@@ -1,0 +1,123 @@
+
+#contact {
+  padding: 80px 20px;
+  background: #121212;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+#contact p {
+  font-size: 1.1rem;
+  color: #ffffff;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+.contact-info-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.contact-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  width: 270px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center;  
+  gap: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #764ba2;
+}
+
+.contact-card h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #764ba2;
+  font-size: 1rem;
+}
+
+.contact-card p,
+.contact-card a {
+  color: #ffffff;
+  font-size: 0.95rem;
+  text-decoration: none;
+  text-align: center;
+}
+
+.contact-card a:hover {
+  color: #764ba2;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #1a1a1a;
+  color: #ffffff;
+  font-size: 0.95rem;
+  resize: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+.button {
+  background: #764ba2;
+  color: #121212;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background: #764ba2;
+  transform: scale(1.05);
+}
+
+.quick-response {
+  color: #ffffff;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+@media(max-width:768px){
+  .contact-info-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-card { width: 90%; }
+}
